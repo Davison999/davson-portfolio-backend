@@ -2,6 +2,7 @@ const express = require('express');
 const cors = require('cors');
 
 const app = express();
+
 const PORT = process.env.PORT || 3000;
 
 // ─── Middleware ───────────────────────────────────────────────
@@ -139,3 +140,4 @@ app.use((req, res) => {
 app.listen(PORT, () => {
   console.log(`🚀 Portfolio API running on port ${PORT}`);
 });
+app.use(express.static('public'))
